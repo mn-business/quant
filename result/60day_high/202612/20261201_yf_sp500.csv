@@ -1,0 +1,13 @@
+﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
+Communication Services,Interactive Home Entertainment,TTWO,Take-Two Interactive,s&p500,2026-11-11,231.31,238.34,227.11,237.61,+0.94%,+13.15%,7.39,3.21,"5,532,000","1,314.46",N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-11-27,127.24,128.72,126.58,128.59,+18.95%,+8.99%,1.35,1.06,"23,335,000","3,000.65",N/A
+Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-11-24,183.63,185.15,180.66,183.79,+1.18%,+5.05%,1.40,0.77,"2,606,500",479.05,N/A
+Consumer Discretionary,Automobile Manufacturers,TSLA,"Tesla, Inc.",s&p500,2026-10-27,407.46,417.00,404.11,413.73,+18.63%,+19.64%,13.73,3.43,"46,424,800","19,207.33",N/A
+Consumer Discretionary,Home Improvement Retail,LOW,Lowe's,s&p500,2026-11-27,236.46,238.95,235.45,236.67,+13.76%,+7.17%,0.21,0.09,"4,514,200","1,068.38",N/A
+Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-11-27,243.26,244.51,240.46,244.26,+13.28%,+8.20%,1.00,0.41,"1,306,900",319.22,N/A
+Consumer Staples,Household Products,CLX,Clorox,s&p500,2026-11-27,111.26,112.03,110.46,111.65,+8.89%,+6.61%,0.39,0.35,"2,558,700",285.68,N/A
+Consumer Staples,Personal Care Products,EL,Estée Lauder Companies (The),s&p500,2026-11-10,113.43,115.24,110.70,114.94,+11.17%,+15.56%,3.27,2.93,"5,298,700",609.03,N/A
+Health Care,Life Sciences Tools & Services,TECH,Bio-Techne,s&p500,2026-11-09,72.83,72.94,72.82,72.88,+0.73%,+0.29%,0.06,0.08,"3,082,200",224.63,N/A
+Information Technology,Communications Equipment,MSI,Motorola Solutions,s&p500,2026-11-27,544.83,548.49,537.93,546.75,+12.50%,+5.10%,1.92,0.35,"2,225,500","1,216.79",N/A
+Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-11-27,320.20,324.67,312.47,323.26,+10.73%,+5.34%,3.06,0.96,"2,282,400",737.81,N/A
+Utilities,Independent Power Producers & Energy Traders,AES,AES Corporation,s&p500,2026-10-26,15.03,15.04,15.03,15.03,+2.04%,+0.07%,0.00,0.0,"7,680,400",115.44,N/A
