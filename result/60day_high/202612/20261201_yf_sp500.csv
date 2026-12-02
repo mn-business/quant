@@ -1,21 +1,21 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-11-16,415.22,438.21,408.97,427.82,+37.10%,+14.41%,18.92,4.63,"5,289,971","2,263.16",N/A
-Communication Services,Interactive Home Entertainment,TTWO,Take-Two Interactive,s&p500,2026-11-30,237.61,243.10,235.52,240.78,+9.59%,+15.01%,3.17,1.33,"4,157,430","1,001.03",N/A
-Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-11-30,128.59,131.59,128.03,130.98,+21.79%,+8.90%,2.39,1.86,"15,946,540","2,088.68",N/A
-Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-11-30,183.79,190.54,183.75,189.09,+5.11%,+4.54%,5.30,2.88,"3,840,537",726.21,N/A
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-11-09,199.65,203.80,196.76,202.73,+11.02%,+9.50%,5.09,2.58,"1,151,917",233.53,N/A
-Consumer Discretionary,Automobile Manufacturers,TSLA,"Tesla, Inc.",s&p500,2026-11-30,413.73,425.66,413.13,424.46,+15.36%,+10.12%,10.73,2.59,"34,990,000","14,851.86",N/A
-Consumer Discretionary,Home Improvement Retail,LOW,Lowe's,s&p500,2026-11-30,236.67,238.54,234.75,236.70,+15.63%,+4.67%,0.03,0.01,"2,550,323",603.66,N/A
-Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NCLH,Norwegian Cruise Line Holdings,s&p500,2026-11-11,18.82,19.07,17.58,19.05,+18.03%,+12.12%,1.53,8.73,"29,261,994",557.44,N/A
-Consumer Staples,Personal Care Products,EL,Estée Lauder Companies (The),s&p500,2026-11-30,114.94,117.36,114.50,116.46,+13.84%,+12.25%,1.52,1.32,"5,191,976",604.66,N/A
-Financials,Financial Exchanges & Data,NDAQ,"Nasdaq, Inc.",s&p500,2026-11-10,110.02,111.79,109.80,111.29,+12.86%,+5.65%,1.91,1.75,"3,945,530",439.10,N/A
-Health Care,Life Sciences Tools & Services,TECH,Bio-Techne,s&p500,2026-11-30,72.88,73.00,72.83,72.99,+0.94%,+0.26%,0.11,0.15,"6,610,732",482.52,N/A
-Industrials,Air Freight & Logistics,UPS,United Parcel Service,s&p500,2026-11-04,114.31,116.20,113.59,115.30,+10.62%,+6.26%,1.73,1.52,"5,744,934",662.39,N/A
-Industrials,Heavy Electrical Equipment,GNRC,Generac,s&p500,2026-10-08,224.40,230.95,220.00,230.54,+24.36%,+12.60%,11.06,5.04,"1,427,704",329.14,N/A
-Industrials,Industrial Conglomerates,DD,DuPont,s&p500,2026-11-10,156.88,158.14,154.83,157.45,+16.98%,+4.10%,2.87,1.86,"1,078,105",169.75,N/A
-Industrials,Industrial Conglomerates,HON,Honeywell Technologies,s&p500,2026-11-09,229.00,235.82,226.48,233.86,+9.52%,+5.36%,5.68,2.49,"2,642,026",617.86,N/A
-Industrials,Industrial Machinery & Supplies & Components,IR,Ingersoll Rand,s&p500,2026-11-09,86.88,87.84,85.22,87.33,+13.34%,+5.29%,1.67,1.95,"2,555,485",223.17,N/A
-Industrials,Industrial Machinery & Supplies & Components,NDSN,Nordson Corporation,s&p500,2026-10-06,334.22,335.72,322.50,334.99,+4.12%,+3.83%,10.01,3.08,"417,565",139.88,N/A
-Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-11-30,323.26,327.88,319.95,327.87,+13.73%,+4.43%,4.61,1.43,"1,606,727",526.80,N/A
-Information Technology,Semiconductors,NXPI,NXP Semiconductors,s&p500,2026-11-11,269.51,271.10,259.45,270.27,+20.31%,+5.56%,12.52,4.86,"5,607,872","1,515.64",N/A
-Utilities,Independent Power Producers & Energy Traders,AES,AES Corporation,s&p500,2026-10-26,15.03,15.05,15.03,15.04,+2.04%,+0.07%,0.01,0.07,"74,496,917","1,120.43",N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-11-16,415.22,438.21,408.90,427.82,+37.10%,+14.41%,18.92,4.63,"5,287,700","2,262.18",N/A
+Communication Services,Interactive Home Entertainment,TTWO,Take-Two Interactive,s&p500,2026-11-30,237.61,243.10,235.52,240.78,+9.59%,+15.01%,3.17,1.33,"4,179,900","1,006.44",N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-11-30,128.59,131.59,128.03,130.98,+21.79%,+8.90%,2.39,1.86,"15,969,000","2,091.62",N/A
+Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-11-30,183.79,190.54,183.75,189.09,+5.11%,+4.54%,5.30,2.88,"3,857,500",729.41,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-11-09,199.65,203.80,196.76,202.73,+11.02%,+9.50%,5.09,2.58,"1,152,000",233.54,N/A
+Consumer Discretionary,Automobile Manufacturers,TSLA,"Tesla, Inc.",s&p500,2026-11-30,413.73,425.66,413.13,424.46,+15.36%,+10.12%,10.73,2.59,"35,038,900","14,872.61",N/A
+Consumer Discretionary,Home Improvement Retail,LOW,Lowe's,s&p500,2026-11-30,236.67,238.55,234.75,236.70,+15.63%,+4.67%,0.03,0.01,"2,552,200",604.11,N/A
+Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NCLH,Norwegian Cruise Line Holdings,s&p500,2026-11-11,18.82,19.07,17.58,19.05,+18.03%,+12.12%,1.53,8.73,"29,294,600",558.06,N/A
+Consumer Staples,Personal Care Products,EL,Estée Lauder Companies (The),s&p500,2026-11-30,114.94,117.36,114.50,116.46,+13.84%,+12.25%,1.52,1.32,"5,248,300",611.22,N/A
+Financials,Financial Exchanges & Data,NDAQ,"Nasdaq, Inc.",s&p500,2026-11-10,110.02,111.79,109.80,111.29,+12.86%,+5.65%,1.91,1.75,"3,945,500",439.09,N/A
+Health Care,Life Sciences Tools & Services,TECH,Bio-Techne,s&p500,2026-11-30,72.88,73.00,72.83,72.99,+0.94%,+0.26%,0.11,0.15,"6,611,200",482.55,N/A
+Industrials,Air Freight & Logistics,UPS,United Parcel Service,s&p500,2026-11-04,114.31,116.21,113.59,115.30,+10.62%,+6.26%,1.73,1.52,"5,745,800",662.49,N/A
+Industrials,Heavy Electrical Equipment,GNRC,Generac,s&p500,2026-10-08,224.40,230.97,220.00,230.54,+24.36%,+12.60%,11.06,5.04,"1,428,100",329.23,N/A
+Industrials,Industrial Conglomerates,DD,DuPont,s&p500,2026-11-10,156.88,158.16,154.83,157.45,+16.98%,+4.10%,2.87,1.86,"1,177,600",185.41,N/A
+Industrials,Industrial Conglomerates,HON,Honeywell Technologies,s&p500,2026-11-09,229.00,235.82,226.48,233.86,+9.52%,+5.36%,5.68,2.49,"2,642,000",617.86,N/A
+Industrials,Industrial Machinery & Supplies & Components,IR,Ingersoll Rand,s&p500,2026-11-09,86.88,87.84,85.21,87.33,+13.34%,+5.29%,1.67,1.95,"2,555,500",223.17,N/A
+Industrials,Industrial Machinery & Supplies & Components,NDSN,Nordson Corporation,s&p500,2026-10-06,334.22,335.73,322.50,334.99,+4.12%,+3.83%,10.01,3.08,"417,600",139.89,N/A
+Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-11-30,323.26,327.88,319.95,327.87,+13.73%,+4.43%,4.61,1.43,"1,606,700",526.79,N/A
+Information Technology,Semiconductors,NXPI,NXP Semiconductors,s&p500,2026-11-11,269.51,271.10,259.45,270.27,+20.31%,+5.56%,12.52,4.86,"5,607,200","1,515.46",N/A
+Utilities,Independent Power Producers & Energy Traders,AES,AES Corporation,s&p500,2026-10-26,15.03,15.05,15.03,15.04,+2.04%,+0.07%,0.01,0.07,"74,504,600","1,120.55",N/A
