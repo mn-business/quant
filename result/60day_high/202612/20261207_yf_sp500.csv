@@ -1,46 +1,22 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-02,93.04,95.15,93.23,93.47,+10.32%,+1.34%,1.20,1.3,"2,454,400",229.41,N/A
-Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-02,190.51,192.37,189.58,191.65,+7.98%,+5.08%,2.25,1.19,"1,686,200",323.16,N/A
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-03,203.96,209.07,203.71,208.37,+10.00%,+7.57%,4.41,2.16,"1,738,900",362.33,N/A
-Consumer Discretionary,Home Improvement Retail,LOW,Lowe's,s&p500,2026-12-03,238.08,243.48,239.17,239.53,+18.64%,+1.30%,1.45,0.61,"2,583,300",618.78,N/A
-Consumer Discretionary,Household Appliances,SN,SharkNinja,s&p500,2026-12-03,257.99,264.04,257.00,262.71,+61.59%,+10.86%,4.72,1.83,"1,483,900",389.84,N/A
-Consumer Discretionary,Other Specialty Retail,ULTA,Ulta Beauty,s&p500,2026-11-09,665.13,683.47,644.05,673.89,+20.96%,+4.89%,37.44,5.88,"1,123,000",756.78,N/A
-Consumer Discretionary,Restaurants,MCD,McDonald's,s&p500,2026-11-25,283.50,286.42,283.17,284.64,+9.63%,+0.71%,3.64,1.3,"3,653,200","1,039.85",N/A
-Consumer Discretionary,Restaurants,YUM,Yum! Brands,s&p500,2026-11-25,167.12,170.24,167.65,168.60,+10.53%,+0.98%,1.67,1.0,"1,610,300",271.50,N/A
-Consumer Staples,Consumer Staples Merchandise Retail,TGT,Target Corporation,s&p500,2026-12-02,176.26,180.86,176.61,176.84,+7.82%,+2.83%,0.89,0.51,"3,026,900",535.28,N/A
-Consumer Staples,Distillers & Vintners,STZ,Constellation Brands,s&p500,2026-11-16,146.63,148.59,145.38,147.31,+14.11%,+4.49%,2.70,1.87,"1,455,300",214.38,N/A
-Consumer Staples,Household Products,CLX,Clorox,s&p500,2026-12-03,111.99,114.63,112.60,112.71,+19.54%,+1.30%,0.72,0.64,"2,368,300",266.93,N/A
-Consumer Staples,Packaged Foods & Meats,SJM,J.M. Smucker Company (The),s&p500,2026-11-16,135.54,138.68,134.00,136.16,+5.95%,+7.33%,3.58,2.7,"1,482,500",201.86,N/A
-Consumer Staples,Personal Care Products,PG,Procter & Gamble,s&p500,2026-12-03,175.15,178.24,175.66,175.88,+19.71%,+1.75%,0.73,0.42,"8,894,800","1,564.42",N/A
-Consumer Staples,Tobacco,MO,Altria,s&p500,2026-11-16,78.90,79.33,78.26,79.28,+14.09%,+3.11%,2.15,2.79,"8,324,600",659.97,N/A
-Financials,Transaction & Payment Processing Services,CPAY,Corpay,s&p500,2026-12-03,463.55,471.29,463.17,465.63,+10.95%,+1.60%,2.08,0.45,"552,600",257.31,N/A
-Health Care,Biotechnology,AMGN,Amgen,s&p500,2026-12-02,482.40,488.53,482.01,485.35,+9.28%,+2.38%,7.83,1.64,"2,302,200","1,117.37",N/A
-Health Care,Biotechnology,REGN,Regeneron Pharmaceuticals,s&p500,2026-12-03,"1,001.37","1,022.69","1,002.00","1,018.84",+20.79%,+2.69%,17.47,1.74,"985,800","1,004.37",N/A
-Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-11-16,"58,900.00","59,000.00","58,000.00","59,000.00",+17.76%,+3.69%,"1,000.00",1.72,"6,653",392.53,N/A
-Health Care,Health Care Equipment,EW,Edwards Lifesciences,s&p500,2026-11-13,107.15,108.94,104.12,107.67,+19.93%,+1.58%,2.71,2.58,"5,476,000",589.60,N/A
-Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-02,720.92,729.85,718.96,721.02,+36.22%,+0.25%,8.97,1.26,"396,300",285.74,N/A
-Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-02,269.43,271.38,267.13,270.37,+12.94%,+2.69%,5.82,2.2,"915,700",247.58,N/A
-Health Care,Health Care Services,LH,Labcorp,s&p500,2026-12-02,381.01,385.51,377.27,381.83,+15.18%,+3.08%,5.26,1.4,"477,300",182.25,N/A
-Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-02,183.92,184.77,180.64,184.37,+22.93%,+2.40%,2.64,1.45,"1,368,000",252.22,N/A
-Health Care,Life Sciences Tools & Services,WAT,Waters Corporation,s&p500,2026-12-03,484.15,492.17,482.18,486.44,+17.62%,+5.55%,2.29,0.47,"887,000",431.47,N/A
-Industrials,Aerospace & Defense,GD,General Dynamics,s&p500,2026-11-03,374.50,382.46,375.22,377.11,+3.07%,+3.78%,2.94,0.79,"809,600",305.31,N/A
-Industrials,Aerospace & Defense,NOC,Northrop Grumman,s&p500,2026-12-03,585.63,596.03,584.31,586.80,+11.09%,+4.97%,1.17,0.2,"578,700",339.58,N/A
-Industrials,Aerospace & Defense,RTX,RTX Corporation,s&p500,2026-12-03,205.49,209.77,205.86,206.26,+2.04%,+3.92%,0.77,0.37,"3,779,700",779.60,N/A
-Industrials,Building Products,MAS,Masco,s&p500,2026-11-27,87.23,88.51,87.30,87.93,+23.12%,+0.80%,0.92,1.06,"1,818,700",159.92,N/A
-Industrials,Environmental & Facilities Services,VLTO,Veralto,s&p500,2026-11-16,120.31,122.00,120.18,120.33,+22.94%,+0.22%,0.59,0.49,"1,539,400",185.24,N/A
-Industrials,Industrial Conglomerates,DD,DuPont,s&p500,2026-12-03,160.27,162.60,159.31,160.72,+22.57%,+2.58%,0.45,0.28,"1,040,000",167.15,N/A
-Industrials,Industrial Machinery & Supplies & Components,FTV,Fortive,s&p500,2026-11-04,68.34,68.88,68.00,68.43,+19.01%,+3.63%,0.43,0.63,"2,771,000",189.62,N/A
-Industrials,Passenger Airlines,LUV,Southwest Airlines,s&p500,2026-11-27,47.21,47.70,46.58,47.23,+21.95%,+0.04%,0.10,0.21,"3,453,000",163.09,N/A
-Information Technology,Communications Equipment,MSI,Motorola Solutions,s&p500,2026-12-03,565.67,574.52,565.51,566.97,+20.06%,+4.06%,1.30,0.23,"1,077,500",610.91,N/A
-Information Technology,Electronic Equipment & Instruments,ROP,Roper Technologies,s&p500,2026-11-04,492.22,503.78,490.98,492.57,+16.63%,+1.68%,7.07,1.46,"600,700",295.89,N/A
-Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-02,334.07,343.88,330.37,337.42,+15.02%,+5.38%,10.83,3.32,"1,192,500",402.37,N/A
-Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-02,31.45,32.46,31.71,32.27,+3.00%,+5.91%,0.95,3.03,"8,165,300",263.49,N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-03,461.91,473.95,455.07,466.61,+40.57%,+27.22%,4.70,1.02,"9,382,800","4,378.11",N/A
-Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-03,181.21,188.86,181.11,183.99,+19.54%,+2.73%,2.78,1.53,"1,053,100",193.76,N/A
-Real Estate,Health Care REITs,VTR,Ventas,s&p500,2026-09-10,90.44,91.10,89.23,90.74,-1.49%,+2.43%,1.85,2.08,"2,362,100",214.34,N/A
-Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-03,250.74,254.99,251.25,254.11,+5.39%,+1.77%,3.37,1.34,"2,209,400",561.43,N/A
-Real Estate,Multi-Family Residential REITs,UDR,"UDR, Inc.",s&p500,2026-11-04,37.22,37.69,37.10,37.37,+2.75%,+1.63%,0.30,0.81,"5,232,300",195.53,N/A
-Real Estate,Multi-Family Residential REITs,VMRK,Vivmark Residential,s&p500,2026-09-14,66.32,66.89,65.70,66.39,+2.20%,+1.27%,0.95,1.45,"4,952,400",328.79,N/A
-Utilities,Electric Utilities,DUK,Duke Energy,s&p500,2026-11-27,131.91,132.88,131.61,132.17,+8.87%,+0.20%,0.82,0.62,"3,859,700",510.14,N/A
-Utilities,Electric Utilities,EIX,Edison International,s&p500,2026-12-03,64.20,65.29,64.32,64.37,+14.33%,+1.32%,0.17,0.26,"2,318,200",149.22,N/A
-Utilities,Water Utilities,AWK,American Water Works,s&p500,2026-12-03,155.28,158.66,156.49,157.04,+11.46%,+2.13%,1.76,1.13,"1,605,800",252.17,N/A
+Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-04,93.47,95.74,94.25,94.44,+14.31%,+4.35%,0.97,1.04,"3,093,415",292.14,N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-11-04,61.62,63.22,62.10,62.41,+6.83%,+4.75%,1.10,1.79,"923,820",57.66,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-11-04,69.65,70.76,68.72,69.80,+6.70%,+4.44%,1.43,2.09,"3,714,265",259.26,N/A
+Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-11-27,153.87,161.67,147.00,160.02,+5.28%,+6.52%,9.73,6.47,"4,457,750",713.33,N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-02,131.35,133.08,130.95,132.94,+26.24%,+3.38%,2.91,2.24,"9,860,967","1,310.92",N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-04,208.37,213.77,207.41,210.28,+13.05%,+6.40%,1.91,0.92,"1,021,812",214.87,N/A
+Consumer Discretionary,Household Appliances,SN,SharkNinja,s&p500,2026-12-04,262.71,269.07,261.40,264.23,+64.32%,+12.10%,1.52,0.58,"1,425,613",376.69,N/A
+Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-11-25,361.53,370.27,361.59,363.24,+6.50%,+3.81%,5.54,1.55,"725,895",263.67,N/A
+Consumer Staples,Consumer Staples Merchandise Retail,TGT,Target Corporation,s&p500,2026-12-04,176.84,179.49,176.61,178.70,+8.67%,+4.51%,1.86,1.05,"3,677,584",657.18,N/A
+Consumer Staples,Household Products,CLX,Clorox,s&p500,2026-12-04,112.71,114.14,111.95,113.67,+22.15%,+1.81%,0.96,0.85,"1,677,092",190.64,N/A
+Consumer Staples,Personal Care Products,PG,Procter & Gamble,s&p500,2026-12-04,175.88,177.83,176.56,176.77,+20.71%,+2.20%,0.89,0.51,"6,344,675","1,121.55",N/A
+Financials,Financial Exchanges & Data,CBOE,Cboe Global Markets,s&p500,2026-11-16,377.50,383.80,375.70,383.52,+28.53%,+6.93%,12.27,3.31,"794,657",304.77,N/A
+Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-11-04,672.68,682.16,673.80,674.55,+16.46%,+1.62%,6.49,0.97,"2,614,768","1,763.79",N/A
+Health Care,Biotechnology,REGN,Regeneron Pharmaceuticals,s&p500,2026-12-04,"1,018.84","1,037.82","1,016.88","1,035.23",+25.07%,+6.77%,16.39,1.61,"1,140,431","1,180.61",N/A
+Health Care,Health Care Equipment,EW,Edwards Lifesciences,s&p500,2026-12-04,107.67,108.72,106.92,107.88,+20.00%,+2.80%,0.21,0.2,"3,763,056",405.96,N/A
+Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-04,270.37,274.84,269.33,270.64,+14.13%,+2.91%,0.27,0.1,"1,159,538",313.82,N/A
+Health Care,Health Care Services,LH,Labcorp,s&p500,2026-12-04,381.83,388.33,382.33,384.33,+17.57%,+3.75%,2.50,0.65,"512,886",197.12,N/A
+Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-04,184.37,185.85,182.70,184.95,+22.60%,+2.04%,0.58,0.31,"1,408,144",260.44,N/A
+Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-04,183.99,187.71,182.64,184.04,+20.78%,+8.21%,0.05,0.03,"1,404,971",258.57,N/A
+Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-04,254.11,258.12,254.28,254.49,+7.76%,+3.73%,0.38,0.15,"2,362,499",601.23,N/A
+Utilities,Water Utilities,AWK,American Water Works,s&p500,2026-12-04,157.04,159.14,157.74,159.00,+13.01%,+4.24%,1.96,1.25,"1,638,873",260.58,N/A
