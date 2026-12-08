@@ -1,0 +1,23 @@
+﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
+Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-04,93.47,95.75,94.25,94.44,+14.31%,+4.35%,0.97,1.04,"3,093,400",292.14,N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-11-04,61.62,63.26,62.10,62.41,+6.83%,+4.75%,1.10,1.79,"946,600",59.08,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-11-04,69.65,70.76,68.72,69.80,+6.70%,+4.44%,1.43,2.09,"4,269,000",297.98,N/A
+Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-11-27,153.87,161.67,146.96,160.02,+5.28%,+6.52%,9.73,6.47,"4,457,900",713.35,N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-02,131.35,133.08,130.95,132.94,+26.24%,+3.38%,2.91,2.24,"10,491,600","1,394.75",N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-04,208.37,213.81,207.41,210.28,+13.05%,+6.40%,1.91,0.92,"1,021,800",214.86,N/A
+Consumer Discretionary,Household Appliances,SN,SharkNinja,s&p500,2026-12-04,262.71,269.33,261.40,264.23,+64.32%,+12.10%,1.52,0.58,"1,426,000",376.79,N/A
+Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-11-25,361.53,370.27,360.43,363.24,+6.50%,+3.81%,5.54,1.55,"795,200",288.85,N/A
+Consumer Staples,Consumer Staples Merchandise Retail,TGT,Target Corporation,s&p500,2026-12-04,176.84,179.49,176.59,178.70,+8.67%,+4.51%,1.86,1.05,"3,678,200",657.29,N/A
+Consumer Staples,Household Products,CLX,Clorox,s&p500,2026-12-04,112.71,114.14,111.94,113.67,+22.15%,+1.81%,0.96,0.85,"1,677,200",190.65,N/A
+Consumer Staples,Personal Care Products,PG,Procter & Gamble,s&p500,2026-12-04,175.88,177.88,176.50,176.77,+20.71%,+2.20%,0.89,0.51,"6,631,500","1,172.25",N/A
+Financials,Financial Exchanges & Data,CBOE,Cboe Global Markets,s&p500,2026-11-16,377.50,383.80,373.88,383.52,+28.53%,+6.93%,12.27,3.31,"794,900",304.86,N/A
+Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-11-04,672.68,682.16,673.77,674.55,+16.46%,+1.62%,6.49,0.97,"2,615,000","1,763.95",N/A
+Health Care,Biotechnology,REGN,Regeneron Pharmaceuticals,s&p500,2026-12-04,"1,018.84","1,037.96","1,016.88","1,035.23",+25.07%,+6.77%,16.39,1.61,"1,170,300","1,211.53",N/A
+Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-07,"59,000.00","59,700.00","59,000.00","59,200.00",+17.69%,+2.25%,200.00,0.34,"8,448",500.12,N/A
+Health Care,Health Care Equipment,EW,Edwards Lifesciences,s&p500,2026-12-04,107.67,108.90,106.92,107.88,+20.00%,+2.80%,0.21,0.2,"3,814,700",411.53,N/A
+Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-04,270.37,274.88,269.33,270.64,+14.13%,+2.91%,0.27,0.1,"1,159,600",313.83,N/A
+Health Care,Health Care Services,LH,Labcorp,s&p500,2026-12-04,381.83,388.33,382.33,384.33,+17.57%,+3.75%,2.50,0.65,"512,900",197.12,N/A
+Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-04,184.37,185.85,182.64,184.95,+22.60%,+2.04%,0.58,0.31,"1,445,800",267.40,N/A
+Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-04,183.99,187.71,182.64,184.04,+20.78%,+8.21%,0.05,0.03,"1,417,400",260.86,N/A
+Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-04,254.11,258.23,254.28,254.49,+7.76%,+3.73%,0.38,0.15,"2,488,900",633.40,N/A
+Utilities,Water Utilities,AWK,American Water Works,s&p500,2026-12-04,157.04,159.14,157.73,159.00,+13.01%,+4.24%,1.96,1.25,"1,639,600",260.70,N/A
