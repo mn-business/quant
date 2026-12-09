@@ -1,31 +1,30 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-01,427.82,436.30,386.50,433.27,+38.86%,+1.27%,44.23,11.37,"9,800,533","4,246.28",N/A
-Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-07,94.44,96.03,94.16,95.08,+17.19%,+3.82%,0.64,0.68,"1,618,277",153.87,N/A
-Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-07,62.41,64.61,62.60,63.79,+9.53%,+4.54%,1.38,2.21,"1,150,352",73.38,N/A
-Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-07,69.80,72.24,69.85,71.09,+8.98%,+4.47%,1.29,1.85,"4,035,388",286.88,N/A
-Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-07,160.02,184.00,166.67,178.56,+22.52%,+21.59%,18.54,11.59,"5,307,440",947.70,N/A
-Communication Services,Cable & Satellite,CMCSA,Comcast,s&p500,2026-11-27,26.08,27.42,26.12,27.33,+3.82%,+7.83%,2.17,8.64,"45,748,003","1,250.52",N/A
-Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-07,132.94,133.76,132.50,133.11,+26.70%,+1.63%,0.17,0.13,"7,842,263","1,043.88",N/A
-Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-04,191.65,193.92,190.00,192.66,+13.03%,+1.89%,1.29,0.68,"1,377,874",265.47,N/A
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-07,210.28,214.27,209.24,211.44,+8.25%,+4.30%,1.16,0.55,"561,202",118.66,N/A
-Consumer Discretionary,"Hotels, Resorts & Cruise Lines",MAR,Marriott International,s&p500,2026-11-11,429.18,433.22,424.45,432.36,+31.50%,+1.10%,6.54,1.53,"746,998",322.97,N/A
-Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-12-07,363.24,365.82,359.73,363.39,+8.34%,+3.33%,0.15,0.04,"330,829",120.22,N/A
-Consumer Discretionary,Restaurants,YUM,Yum! Brands,s&p500,2026-12-04,168.60,168.99,165.74,168.66,+12.81%,+3.29%,1.40,0.84,"991,576",167.24,N/A
-Consumer Staples,Packaged Foods & Meats,HSY,Hershey Company (The),s&p500,2026-11-27,182.77,183.73,179.39,183.71,+6.03%,+4.57%,1.55,0.85,"1,303,970",239.55,N/A
-Consumer Staples,Personal Care Products,PG,Procter & Gamble,s&p500,2026-12-07,176.77,177.53,175.13,177.15,+21.68%,+2.98%,0.38,0.21,"4,766,707",844.40,N/A
-Financials,Financial Exchanges & Data,CBOE,Cboe Global Markets,s&p500,2026-12-07,383.52,389.27,377.15,388.39,+32.41%,+6.72%,4.87,1.27,"953,241",370.23,N/A
-Financials,Financial Exchanges & Data,ICE,Intercontinental Exchange,s&p500,2026-11-11,180.59,181.76,178.20,181.07,+14.78%,+1.29%,3.06,1.72,"2,164,807",391.98,N/A
-Financials,Financial Exchanges & Data,NDAQ,"Nasdaq, Inc.",s&p500,2026-12-02,112.85,117.12,113.00,116.06,+22.12%,+4.29%,3.70,3.29,"5,920,825",687.17,N/A
-Financials,Insurance Brokers,WTW,Willis Towers Watson,s&p500,2026-11-27,359.85,360.80,352.05,360.05,+10.67%,+3.08%,3.38,0.95,"240,479",86.58,N/A
-Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-12-07,674.55,678.89,672.00,677.74,+18.72%,+2.47%,3.19,0.47,"1,311,403",888.79,N/A
-Financials,Transaction & Payment Processing Services,V,Visa Inc.,s&p500,2026-11-04,436.57,437.55,432.25,437.38,+18.65%,+2.92%,3.82,0.88,"3,297,402","1,442.22",N/A
-Health Care,Biotechnology,REGN,Regeneron Pharmaceuticals,s&p500,2026-12-07,"1,035.23","1,061.95","1,024.34","1,061.16",+30.96%,+8.52%,25.93,2.5,"952,160","1,010.39",N/A
-Health Care,Health Care Distributors,COR,Cencora,s&p500,2026-11-13,359.03,364.77,355.09,363.76,+12.03%,+5.64%,5.88,1.64,"862,688",313.81,N/A
-Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-07,"59,000.00","59,700.00","59,000.00","59,200.00",+17.69%,+2.25%,200.00,0.34,"8,448",500.12,N/A
-Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-04,721.02,725.44,714.22,722.59,+38.90%,+1.80%,4.21,0.59,"338,649",244.70,N/A
-Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-07,270.64,272.63,267.34,271.69,+15.37%,+2.97%,1.05,0.39,"779,276",211.72,N/A
-Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-11-16,195.24,197.60,188.32,196.93,+16.79%,+9.01%,10.18,5.45,"1,254,185",246.99,N/A
-Information Technology,IT Consulting & Other Services,IBM,IBM,s&p500,2026-12-03,274.67,286.82,267.64,286.71,+23.54%,+16.30%,18.64,6.95,"7,777,567","2,229.95",N/A
-Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-04,32.27,33.07,31.44,32.83,+10.15%,+7.83%,1.28,4.07,"5,072,385",166.55,N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-04,466.61,481.24,458.00,471.48,+39.91%,+18.59%,16.34,3.59,"8,244,491","3,887.15",N/A
-Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-07,184.04,187.24,183.11,184.17,+27.47%,+6.55%,0.13,0.07,"720,503",132.70,N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-01,427.82,436.30,386.50,433.38,+38.90%,+1.30%,44.34,11.4,"10,685,400","4,630.84",N/A
+Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-07,94.44,96.03,94.16,94.92,+17.00%,+3.65%,0.48,0.51,"2,439,200",231.53,N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-07,62.41,64.61,62.60,63.73,+9.43%,+4.44%,1.32,2.12,"1,324,000",84.38,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-07,69.80,72.24,69.85,71.03,+8.89%,+4.38%,1.23,1.76,"5,361,300",380.81,N/A
+Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-07,160.02,184.00,166.67,178.39,+22.40%,+21.47%,18.37,11.48,"5,883,100","1,049.49",N/A
+Communication Services,Cable & Satellite,CMCSA,Comcast,s&p500,2026-11-27,26.08,27.43,26.12,27.31,+3.72%,+7.73%,2.15,8.55,"54,082,800","1,477.00",N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-07,132.94,133.76,132.50,133.07,+26.66%,+1.60%,0.13,0.1,"12,898,800","1,716.44",N/A
+Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-04,191.65,193.92,190.00,192.35,+12.85%,+1.72%,0.98,0.51,"1,857,400",357.27,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-07,210.28,214.28,209.25,211.05,+8.05%,+4.10%,0.77,0.37,"731,600",154.40,N/A
+Consumer Discretionary,"Hotels, Resorts & Cruise Lines",MAR,Marriott International,s&p500,2026-11-11,429.18,433.32,424.45,432.09,+31.42%,+1.04%,6.27,1.47,"1,508,100",651.63,N/A
+Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-12-07,363.24,365.82,359.73,363.31,+8.32%,+3.30%,0.07,0.02,"534,800",194.30,N/A
+Consumer Staples,Packaged Foods & Meats,HSY,Hershey Company (The),s&p500,2026-11-27,182.77,183.83,179.39,183.56,+5.94%,+4.49%,1.40,0.77,"1,715,900",314.97,N/A
+Consumer Staples,Personal Care Products,PG,Procter & Gamble,s&p500,2026-12-07,176.77,177.53,175.13,177.08,+21.64%,+2.94%,0.31,0.18,"6,617,300","1,171.79",N/A
+Financials,Financial Exchanges & Data,CBOE,Cboe Global Markets,s&p500,2026-12-07,383.52,389.27,377.15,388.74,+32.53%,+6.82%,5.22,1.36,"1,303,700",506.80,N/A
+Financials,Financial Exchanges & Data,ICE,Intercontinental Exchange,s&p500,2026-11-11,180.59,181.76,178.20,181.10,+14.79%,+1.31%,3.09,1.74,"3,869,600",700.78,N/A
+Financials,Financial Exchanges & Data,NDAQ,"Nasdaq, Inc.",s&p500,2026-12-02,112.85,117.13,113.00,116.02,+22.07%,+4.25%,3.66,3.26,"7,012,500",813.59,N/A
+Financials,Insurance Brokers,WTW,Willis Towers Watson,s&p500,2026-11-27,359.85,360.80,352.06,360.07,+10.67%,+3.08%,3.40,0.95,"408,100",146.94,N/A
+Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-12-07,674.55,678.90,672.00,677.43,+18.66%,+2.42%,2.88,0.43,"1,895,900","1,284.34",N/A
+Financials,Transaction & Payment Processing Services,V,Visa Inc.,s&p500,2026-11-04,436.57,437.55,432.24,437.47,+18.67%,+2.94%,3.91,0.9,"4,532,300","1,982.75",N/A
+Health Care,Biotechnology,REGN,Regeneron Pharmaceuticals,s&p500,2026-12-07,"1,035.23","1,061.95","1,024.34","1,060.48",+30.87%,+8.45%,25.25,2.44,"1,143,500","1,212.66",N/A
+Health Care,Health Care Distributors,COR,Cencora,s&p500,2026-11-13,359.03,364.77,355.09,363.36,+11.91%,+5.53%,5.48,1.53,"1,197,000",434.94,N/A
+Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-07,"59,000.00","59,700.00","59,000.00","59,200.00",+17.69%,+2.25%,200.00,0.34,"8,300",491.36,N/A
+Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-04,721.02,725.44,714.22,722.32,+38.85%,+1.76%,3.94,0.55,"452,500",326.85,N/A
+Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-07,270.64,272.63,267.34,271.62,+15.34%,+2.94%,0.98,0.36,"992,600",269.61,N/A
+Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-11-16,195.24,197.60,188.32,196.54,+16.56%,+8.79%,9.79,5.24,"1,689,000",331.96,N/A
+Information Technology,IT Consulting & Other Services,IBM,IBM,s&p500,2026-12-03,274.67,286.91,267.64,286.19,+23.31%,+16.08%,18.11,6.76,"9,411,500","2,693.48",N/A
+Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-04,32.27,33.07,31.44,32.81,+10.06%,+7.75%,1.26,3.99,"6,780,200",222.46,N/A
+Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-04,466.61,481.24,458.00,471.11,+39.80%,+18.50%,15.97,3.51,"10,120,600","4,767.92",N/A
+Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-07,184.04,187.25,183.11,184.17,+27.47%,+6.55%,0.13,0.07,"1,244,100",229.13,N/A
