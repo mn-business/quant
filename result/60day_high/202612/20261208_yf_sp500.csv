@@ -1,5 +1,5 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-01,427.82,436.30,386.50,433.38,+38.90%,+1.30%,44.34,11.4,"10,685,400","4,630.84",N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-01,427.82,436.30,386.50,433.38,+38.90%,+1.30%,44.34,11.4,"10,710,500","4,641.72",N/A
 Communication Services,Advertising,OMC,Omnicom Group,s&p500,2026-12-07,94.44,96.03,94.16,94.92,+17.00%,+3.65%,0.48,0.51,"2,439,200",231.53,N/A
 Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-07,62.41,64.61,62.60,63.73,+9.43%,+4.44%,1.32,2.12,"1,324,000",84.38,N/A
 Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-07,69.80,72.24,69.85,71.03,+8.89%,+4.38%,1.23,1.76,"5,361,300",380.81,N/A
@@ -24,7 +24,7 @@ Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-07,"59,
 Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-04,721.02,725.44,714.22,722.32,+38.85%,+1.76%,3.94,0.55,"452,500",326.85,N/A
 Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-07,270.64,272.63,267.34,271.62,+15.34%,+2.94%,0.98,0.36,"992,600",269.61,N/A
 Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-11-16,195.24,197.60,188.32,196.54,+16.56%,+8.79%,9.79,5.24,"1,689,000",331.96,N/A
-Information Technology,IT Consulting & Other Services,IBM,IBM,s&p500,2026-12-03,274.67,286.91,267.64,286.19,+23.31%,+16.08%,18.11,6.76,"9,411,500","2,693.48",N/A
+Information Technology,IT Consulting & Other Services,IBM,IBM,s&p500,2026-12-03,274.67,286.91,267.64,286.19,+23.31%,+16.08%,18.11,6.76,"9,425,000","2,697.34",N/A
 Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-04,32.27,33.07,31.44,32.81,+10.06%,+7.75%,1.26,3.99,"6,780,200",222.46,N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-04,466.61,481.24,458.00,471.11,+39.80%,+18.50%,15.97,3.51,"10,120,600","4,767.92",N/A
+Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-04,466.61,481.24,458.00,471.11,+39.80%,+18.50%,15.97,3.51,"10,141,600","4,777.81",N/A
 Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-07,184.04,187.25,183.11,184.17,+27.47%,+6.55%,0.13,0.07,"1,244,100",229.13,N/A
