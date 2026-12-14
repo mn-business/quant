@@ -1,0 +1,10 @@
+﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-10,438.37,455.90,438.18,448.53,+38.45%,+15.75%,10.16,2.32,"4,812,300","2,158.46",N/A
+Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-09,193.55,197.56,193.41,195.93,+15.15%,+2.23%,2.55,1.32,"4,181,500",819.28,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-09,213.28,214.94,208.49,214.55,+12.74%,+2.97%,6.19,2.97,"1,411,300",302.79,N/A
+Consumer Discretionary,Automotive Retail,CVNA,Carvana,s&p500,2026-11-04,77.56,79.40,76.08,77.97,+12.74%,+6.55%,3.70,4.98,"11,551,000",900.63,N/A
+Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-11,"60,000.00","60,500.00","59,800.00","60,200.00",+19.68%,+2.03%,200.00,0.33,"10,306",620.42,N/A
+Industrials,Aerospace & Defense,GE,GE Aerospace,s&p500,2026-12-09,346.12,349.15,340.01,346.19,+6.96%,+2.78%,11.19,3.34,"5,488,900","1,900.20",N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-09,233.17,236.31,226.14,234.27,+2.03%,+2.46%,12.26,5.52,"3,714,700",870.24,N/A
+Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-12-08,196.54,199.90,193.32,196.97,+17.43%,+9.05%,2.43,1.25,"1,676,300",330.18,N/A
+Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-11,"18,800.00","19,900.00","18,200.00","19,500.00",+10.48%,+15.04%,700.00,3.72,"3,906",76.17,N/A
