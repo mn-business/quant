@@ -1,0 +1,8 @@
+﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-11,214.55,219.93,212.38,218.98,+13.04%,+4.14%,4.43,2.06,"1,443,000",315.99,N/A
+Consumer Discretionary,Automotive Retail,CVNA,Carvana,s&p500,2026-12-11,77.97,79.50,77.80,78.21,+10.36%,+5.01%,0.24,0.31,"8,088,200",632.58,N/A
+Consumer Discretionary,Restaurants,MCD,McDonald's,s&p500,2026-12-04,284.64,288.88,283.67,287.52,+11.66%,+1.21%,3.74,1.32,"5,057,300","1,454.07",N/A
+Consumer Discretionary,Restaurants,YUM,Yum! Brands,s&p500,2026-12-09,169.14,171.65,168.95,170.50,+16.52%,+1.94%,1.37,0.81,"2,577,300",439.43,N/A
+Consumer Staples,Food Retail,CASY,Casey's,s&p500,2026-12-10,741.32,760.39,740.00,757.40,+21.84%,+5.41%,17.46,2.36,"477,300",361.51,N/A
+Financials,Commercial & Residential Mortgage Finance,RKT,Rocket Companies,s&p500,2026-12-02,15.58,15.91,15.44,15.71,+27.83%,+3.83%,0.17,1.09,"37,728,100",592.71,N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-11,234.27,241.39,232.49,237.61,+4.61%,+4.45%,3.34,1.43,"3,074,000",730.41,N/A
