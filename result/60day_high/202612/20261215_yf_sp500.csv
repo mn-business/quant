@@ -1,7 +1,7 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-14,218.98,223.13,216.97,220.90,+16.18%,+4.67%,1.92,0.88,"1,197,430",264.51,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-14,218.98,223.14,216.97,220.90,+16.18%,+4.67%,1.92,0.88,"1,197,400",264.51,N/A
 Consumer Discretionary,Restaurants,CMG,Chipotle Mexican Grill,s&p500,2026-09-18,"23,100.00","24,250.00","22,200.00","24,250.00",+6.36%,+20.35%,"1,550.00",6.83,"2,557,900","62,029.07",N/A
-Consumer Staples,Food Retail,CASY,Casey's,s&p500,2026-12-14,757.40,766.92,747.98,765.00,+30.29%,+6.18%,7.60,1.0,"677,875",518.57,N/A
+Consumer Staples,Food Retail,CASY,Casey's,s&p500,2026-12-14,757.40,766.93,747.99,765.00,+30.29%,+6.18%,7.60,1.0,"677,900",518.59,N/A
 Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-14,"60,200.00","60,200.00","60,200.00","60,200.00",+19.68%,+1.69%,0.00,0.0,"2,000",120.40,N/A
 Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-09-28,"24,500.00","24,500.00","23,950.00","24,500.00",+3.38%,+4.26%,550.00,2.3,"10,000",245.00,N/A
-Utilities,Multi-Utilities,PCG,PG&E Corporation,s&p500,2026-12-02,14.64,14.98,14.44,14.77,+12.32%,+3.29%,0.34,2.36,"44,422,561",656.12,N/A
+Utilities,Multi-Utilities,PCG,PG&E Corporation,s&p500,2026-12-02,14.64,14.98,14.43,14.77,+12.32%,+3.29%,0.34,2.36,"44,425,500",656.16,N/A
