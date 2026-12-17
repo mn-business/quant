@@ -1,6 +1,11 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-15,220.90,223.75,217.38,221.29,+15.00%,+3.76%,0.39,0.18,"1,435,400",317.64,N/A
+Consumer Discretionary,Automotive Retail,CVNA,Carvana,s&p500,2026-12-14,78.21,79.44,77.74,78.50,+19.23%,+5.70%,1.76,2.29,"2,784,072",218.55,N/A
+Health Care,Biotechnology,MRNA,Moderna,s&p500,2026-11-09,269.00,282.47,241.57,277.12,+75.31%,+16.10%,56.29,25.49,"22,980,130","6,368.25",N/A
 Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-14,"60,200.00","62,500.00","60,000.00","62,000.00",+21.81%,+3.85%,"2,000.00",3.33,"7,710",478.02,N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-14,237.61,241.20,235.12,239.55,+6.11%,+7.90%,4.61,1.96,"523,960",125.51,N/A
 Industrials,Aerospace & Defense,TDG,TransDigm Group,s&p500,2026-09-22,"2,240.00","2,380.00","2,110.00","2,380.00",+5.78%,+19.00%,150.00,6.73,"198,320",472.00,N/A
-Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-11-04,194.86,196.84,190.00,195.61,+10.90%,+2.60%,4.08,2.13,"4,225,400",826.53,N/A
+Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-09,120.57,125.83,120.25,124.99,+13.38%,+7.68%,4.84,4.03,"12,995,770","1,624.34",N/A
+Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-10-07,376.51,383.12,368.00,380.65,+9.60%,+17.97%,19.97,5.54,"14,640,920","5,573.07",N/A
+Information Technology,Semiconductors,MPWR,Monolithic Power Systems,s&p500,2026-11-11,"1,478.69","1,518.99","1,440.80","1,513.40",+29.40%,+17.37%,130.74,9.46,"316,092",478.37,N/A
+Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-16,195.61,196.27,193.31,195.84,+11.54%,+4.16%,0.23,0.12,"847,344",165.94,N/A
 Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-14,"19,500.00","20,600.00","19,000.00","20,600.00",+14.76%,+16.71%,"1,150.00",5.91,712,14.67,N/A
