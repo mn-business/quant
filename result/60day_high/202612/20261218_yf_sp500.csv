@@ -1,9 +1,12 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-11,448.53,458.00,434.26,450.08,+39.95%,+2.67%,1.87,0.42,"4,165,382","1,874.76",N/A
-Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-07,184.95,186.74,182.65,185.19,+18.45%,+4.85%,1.78,0.97,"1,624,059",300.76,N/A
-Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-14,237.61,241.87,235.12,240.92,+6.72%,+8.52%,5.98,2.55,"2,282,673",549.94,N/A
-Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-10-07,215.83,219.93,208.70,219.67,+10.09%,+16.80%,15.56,7.62,"8,555,357","1,879.36",N/A
-Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-09,120.57,126.14,120.25,125.22,+13.59%,+7.87%,5.07,4.22,"38,264,544","4,791.49",N/A
-Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-10-07,376.51,389.64,368.00,389.05,+12.02%,+20.58%,28.37,7.87,"40,832,015","15,885.69",N/A
-Information Technology,Semiconductors,MPWR,Monolithic Power Systems,s&p500,2026-11-11,"1,478.69","1,544.30","1,440.80","1,539.97",+31.67%,+19.43%,157.31,11.38,"1,231,609","1,896.64",N/A
-Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-16,195.61,196.27,193.31,196.13,+11.70%,+4.31%,0.52,0.27,"2,988,293",586.09,N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-11,448.53,458.30,434.26,450.08,+39.95%,+2.67%,1.87,0.42,"4,198,700","1,889.75",N/A
+Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-07,184.95,186.74,182.65,185.19,+18.45%,+4.85%,1.78,0.97,"1,624,700",300.88,N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-14,237.61,241.87,235.00,240.92,+6.72%,+8.52%,5.98,2.55,"2,290,600",551.85,N/A
+Industrials,Aerospace & Defense,TDG,TransDigm Group,s&p500,2026-12-17,"2,380.00","2,540.00","2,380.00","2,400.00",+9.59%,+15.94%,20.00,0.84,"310,381",744.91,N/A
+Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-09-28,"24,500.00","24,500.00","24,500.00","24,500.00",+2.51%,+2.51%,500.00,2.08,"3,779",92.59,N/A
+Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-10-07,215.83,219.97,208.63,219.67,+10.09%,+16.80%,15.56,7.62,"9,363,600","2,056.90",N/A
+Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-09,120.57,126.14,120.24,125.22,+13.59%,+7.87%,5.07,4.22,"45,189,800","5,658.67",N/A
+Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-10-07,376.51,389.64,368.00,389.05,+12.02%,+20.58%,28.37,7.87,"42,499,900","16,534.59",N/A
+Information Technology,Semiconductors,MPWR,Monolithic Power Systems,s&p500,2026-11-11,"1,478.69","1,544.64","1,440.80","1,539.97",+31.67%,+19.43%,157.31,11.38,"1,246,100","1,918.96",N/A
+Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-16,195.61,196.28,193.31,196.13,+11.70%,+4.31%,0.52,0.27,"3,017,700",591.86,N/A
+Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-14,"19,500.00","20,600.00","19,000.00","20,600.00",+14.76%,+16.71%,"1,150.00",5.91,900,18.54,N/A
