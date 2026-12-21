@@ -1,19 +1,23 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-17,450.08,496.56,447.16,491.71,+59.62%,+9.63%,41.63,9.25,"13,330,100","6,554.54",N/A
-Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-09,182.07,186.62,173.39,183.91,+43.49%,+4.64%,10.77,6.22,"5,053,900",929.46,N/A
-Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-08,49.03,50.11,48.55,50.11,+4.20%,+4.55%,1.64,3.38,"71,904,800","3,603.15",N/A
-Consumer Discretionary,Automotive Retail,CVNA,Carvana,s&p500,2026-12-14,78.21,80.74,77.54,79.66,+22.35%,+2.17%,2.29,2.96,"12,010,400",956.75,N/A
-Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NCLH,Norwegian Cruise Line Holdings,s&p500,2026-12-02,19.15,19.65,18.42,19.51,+38.17%,+2.20%,1.27,6.96,"39,134,500",763.51,N/A
-Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-12-02,244.79,250.53,240.30,245.37,+17.24%,+5.80%,13.86,5.99,"3,668,900",900.24,N/A
-Consumer Staples,Food Retail,CASY,Casey's,s&p500,2026-12-15,765.00,785.77,755.35,775.70,+29.83%,+4.83%,22.73,3.02,"902,300",699.91,N/A
-Financials,Transaction & Payment Processing Services,CPAY,Corpay,s&p500,2026-12-04,465.63,477.07,462.28,471.49,+18.54%,+8.12%,8.98,1.94,"1,345,200",634.25,N/A
-Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-08,271.62,274.06,270.01,271.81,+10.29%,+2.79%,0.48,0.18,"1,274,100",346.31,N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-18,491.71,502.27,490.29,493.97,+49.61%,+14.36%,2.26,0.46,"3,100,478","1,531.54",N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-08,63.73,64.44,61.70,64.17,+10.82%,+2.93%,3.01,4.93,"584,516",37.51,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-08,71.03,72.17,69.25,71.85,+10.90%,+3.25%,3.43,5.01,"2,259,611",162.35,N/A
+Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-18,50.11,50.29,49.73,50.28,+5.44%,+3.57%,0.17,0.33,"9,700,795",487.71,N/A
+Consumer Discretionary,Automotive Retail,CVNA,Carvana,s&p500,2026-12-18,79.66,81.76,79.96,81.04,+20.63%,+3.62%,1.38,1.73,"2,908,156",235.68,N/A
+Financials,Commercial & Residential Mortgage Finance,RKT,Rocket Companies,s&p500,2026-12-14,15.71,16.09,15.62,15.86,+30.32%,+0.95%,0.27,1.73,"19,150,002",303.72,N/A
+Health Care,Life Sciences Tools & Services,A,Agilent Technologies,s&p500,2026-12-17,185.19,188.02,184.41,186.26,+15.02%,+6.62%,1.68,0.91,"689,558",128.44,N/A
+Health Care,Life Sciences Tools & Services,DHR,Danaher Corporation,s&p500,2026-10-29,236.98,239.44,234.30,237.63,+10.10%,+6.28%,4.46,1.91,"1,261,311",299.73,N/A
+Health Care,Life Sciences Tools & Services,WAT,Waters Corporation,s&p500,2026-12-04,486.44,490.85,484.95,487.65,+15.03%,+6.01%,4.36,0.9,"222,016",108.27,N/A
+Industrials,Aerospace & Defense,GE,GE Aerospace,s&p500,2026-12-11,346.19,349.88,340.00,347.46,+8.92%,+2.68%,8.02,2.36,"2,165,748",752.51,N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-17,240.92,246.38,241.08,245.50,+7.97%,+3.32%,5.12,2.13,"780,840",191.70,N/A
 Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-09-28,"24,500.00","24,800.00","24,500.00","24,650.00",+1.86%,+2.92%,150.00,0.61,"4,114",101.41,N/A
-Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-12-17,219.67,229.68,217.41,226.20,+13.45%,+19.33%,6.53,2.97,"15,321,700","3,465.77",N/A
-Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-17,125.22,132.32,125.68,130.97,+19.60%,+11.39%,5.75,4.59,"83,941,000","10,993.75",N/A
-Information Technology,Internet Services & Infrastructure,AKAM,Akamai Technologies,s&p500,2026-09-23,118.44,119.59,112.85,119.17,+14.02%,+9.00%,6.75,6.0,"8,607,400","1,025.74",N/A
-Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-12-17,389.05,395.00,381.96,391.05,+9.55%,+11.47%,2.00,0.51,"100,285,300","39,216.57",N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-08,471.11,503.50,479.33,487.45,+34.07%,+10.83%,21.46,4.61,"15,429,400","7,521.06",N/A
-Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-08,184.17,191.35,179.22,186.10,+27.30%,+10.89%,5.80,3.22,"2,992,900",556.98,N/A
-Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-17,196.13,199.89,196.97,198.26,+13.96%,+4.79%,2.13,1.09,"5,773,900","1,144.73",N/A
+Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-12-18,226.20,231.38,226.74,230.55,+12.23%,+21.84%,4.35,1.92,"4,835,838","1,114.90",N/A
+Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-18,130.97,132.24,129.01,131.92,+18.36%,+10.85%,0.95,0.73,"14,736,837","1,944.08",N/A
+Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-12-18,391.05,403.00,389.85,395.12,+8.95%,+13.50%,4.07,1.04,"15,958,777","6,305.58",N/A
+Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-10-12,192.94,195.67,189.57,194.21,+10.83%,+15.34%,4.38,2.31,"2,830,445",549.69,N/A
+Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-18,487.45,501.66,479.29,491.91,+32.32%,+14.36%,4.46,0.91,"4,692,838","2,308.43",N/A
+Real Estate,Health Care REITs,VTR,Ventas,s&p500,2026-12-04,90.74,91.08,89.46,91.04,+4.61%,+1.60%,1.33,1.49,"846,038",77.03,N/A
+Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-07,254.49,257.20,252.04,256.86,+10.35%,+1.19%,3.39,1.34,"1,060,352",272.36,N/A
+Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-18,198.26,199.23,197.24,198.88,+13.91%,+4.94%,0.62,0.31,"1,546,036",307.48,N/A
 Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-18,"21,850.00","23,200.00","20,350.00","23,200.00",+37.69%,+18.97%,"1,350.00",6.18,"3,810",88.39,N/A
+Utilities,Independent Power Producers & Energy Traders,NRG,NRG Energy,s&p500,2026-10-07,108.61,109.92,107.59,108.76,+5.31%,+8.93%,1.61,1.51,"1,140,421",124.04,N/A
