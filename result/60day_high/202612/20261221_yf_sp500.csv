@@ -8,7 +8,7 @@ Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-12-02,244.
 Consumer Staples,Food Retail,CASY,Casey's,s&p500,2026-12-15,765.00,785.77,755.35,775.70,+29.83%,+4.83%,22.73,3.02,"902,300",699.91,N/A
 Financials,Transaction & Payment Processing Services,CPAY,Corpay,s&p500,2026-12-04,465.63,477.07,462.28,471.49,+18.54%,+8.12%,8.98,1.94,"1,345,200",634.25,N/A
 Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-08,271.62,274.06,270.01,271.81,+10.29%,+2.79%,0.48,0.18,"1,274,100",346.31,N/A
-Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-09-28,"24,500.00","24,800.00","24,800.00","24,800.00",+2.48%,+3.55%,300.00,1.22,109,2.70,N/A
+Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-09-28,"24,500.00","24,800.00","24,500.00","24,650.00",+1.86%,+2.92%,150.00,0.61,"4,114",101.41,N/A
 Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-12-17,219.67,229.68,217.41,226.20,+13.45%,+19.33%,6.53,2.97,"15,321,700","3,465.77",N/A
 Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-17,125.22,132.32,125.68,130.97,+19.60%,+11.39%,5.75,4.59,"83,941,000","10,993.75",N/A
 Information Technology,Internet Services & Infrastructure,AKAM,Akamai Technologies,s&p500,2026-09-23,118.44,119.59,112.85,119.17,+14.02%,+9.00%,6.75,6.0,"8,607,400","1,025.74",N/A
@@ -16,4 +16,4 @@ Information Technology,Semiconductors,AVGO,Broadcom,s&p500,2026-12-17,389.05,395
 Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-08,471.11,503.50,479.33,487.45,+34.07%,+10.83%,21.46,4.61,"15,429,400","7,521.06",N/A
 Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-08,184.17,191.35,179.22,186.10,+27.30%,+10.89%,5.80,3.22,"2,992,900",556.98,N/A
 Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-17,196.13,199.89,196.97,198.26,+13.96%,+4.79%,2.13,1.09,"5,773,900","1,144.73",N/A
-Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-17,"20,600.00","21,850.00","21,850.00","21,850.00",+29.29%,+16.22%,"1,250.00",6.07,400,8.74,N/A
+Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-18,"21,850.00","23,200.00","20,350.00","23,200.00",+37.69%,+18.97%,"1,350.00",6.18,"3,810",88.39,N/A
