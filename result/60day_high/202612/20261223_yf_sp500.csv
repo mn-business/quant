@@ -1,16 +1,18 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-21,496.16,503.66,489.80,497.60,+51.37%,+15.04%,1.44,0.29,"4,716,746","2,347.05",N/A
 Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-21,64.13,65.55,64.63,65.37,+14.04%,+5.55%,1.24,1.93,"743,274",48.59,N/A
-Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-21,71.76,73.35,72.11,73.16,+13.87%,+5.54%,1.40,1.95,"849,532",62.15,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-21,71.76,73.35,72.11,73.11,+13.79%,+5.47%,1.35,1.88,"4,199,619",307.03,N/A
 Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-21,50.18,50.56,50.19,50.41,+8.53%,+5.46%,0.23,0.46,"17,607,788",887.61,N/A
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-16,221.29,223.20,221.24,221.49,+17.27%,+0.27%,1.10,0.5,"184,855",40.94,N/A
-Health Care,Health Care Equipment,ABT,Abbott Laboratories,s&p500,2026-12-17,"62,000.00","63,800.00","63,800.00","63,800.00",+27.09%,+6.33%,"2,900.00",4.76,"1,011",64.50,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-16,221.29,224.13,220.97,224.13,+18.67%,+1.46%,3.73,1.69,"1,118,283",250.64,N/A
+Consumer Discretionary,Broadline Retail,AMZN,Amazon,s&p500,2026-11-10,270.87,273.00,269.88,272.83,+7.00%,+8.75%,3.21,1.19,"39,931,937","10,894.63",N/A
 Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-08,722.32,726.50,718.73,724.95,+39.01%,+4.98%,5.67,0.79,"358,354",259.79,N/A
 Industrials,Aerospace & Defense,RTX,RTX Corporation,s&p500,2026-12-04,206.26,207.57,205.35,206.84,+8.30%,+3.60%,1.43,0.7,"3,092,639",639.68,N/A
-Industrials,Diversified Support Services,CPRT,Copart,s&p500,2026-12-21,33.43,34.21,33.54,33.79,+17.31%,+3.22%,0.36,1.06,"6,607,210",223.23,N/A
-Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-12-22,"24,700.00","24,800.00","24,700.00","24,800.00",+1.22%,+2.48%,100.00,0.4,"3,200",79.36,N/A
+Industrials,Diversified Support Services,CPRT,Copart,s&p500,2026-12-21,33.43,34.21,33.42,33.58,+16.60%,+2.60%,0.15,0.45,"16,896,282",567.38,N/A
+Industrials,Human Resource & Employment Services,ADP,Automatic Data Processing,s&p500,2026-12-22,"24,700.00","24,800.00","24,300.00","24,800.00",+1.22%,+2.48%,100.00,0.4,"6,443",159.79,N/A
 Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-04,337.42,338.24,333.43,337.92,+12.86%,+4.20%,5.23,1.57,"749,650",253.32,N/A
-Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-21,195.13,196.94,193.10,195.58,+12.23%,+13.97%,0.45,0.23,"1,288,124",251.93,N/A
-Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-21,255.56,258.84,256.00,258.32,+12.12%,+2.76%,2.76,1.08,"565,786",146.15,N/A
+Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-21,195.13,197.40,193.10,196.73,+12.89%,+14.64%,1.60,0.82,"4,457,530",876.93,N/A
+Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-21,255.56,259.14,256.00,258.65,+12.27%,+2.89%,3.09,1.21,"2,996,659",775.09,N/A
 Real Estate,Multi-Family Residential REITs,UDR,"UDR, Inc.",s&p500,2026-12-04,37.37,37.53,37.23,37.44,+9.79%,+1.46%,0.25,0.67,"3,109,595",116.42,N/A
-Real Estate,Multi-Family Residential REITs,VMRK,Vivmark Residential,s&p500,2026-12-04,66.39,66.78,66.11,66.47,+6.61%,+0.24%,0.28,0.42,"735,534",48.89,N/A
+Real Estate,Multi-Family Residential REITs,VMRK,Vivmark Residential,s&p500,2026-12-04,66.39,66.78,66.11,66.71,+6.99%,+0.60%,0.52,0.79,"3,348,886",223.40,N/A
 Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-21,199.07,201.84,199.28,200.66,+14.50%,+4.77%,1.59,0.8,"3,008,061",603.60,N/A
+Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-21,"22,600.00","24,000.00","22,600.00","24,000.00",+42.01%,+23.39%,"1,400.00",6.19,804,19.30,N/A
