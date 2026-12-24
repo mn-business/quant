@@ -1,50 +1,50 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-22,497.60,509.68,496.90,505.65,+64.04%,+12.35%,9.16,1.84,"1,899,535",960.50,N/A
-Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-22,65.37,66.22,65.23,66.17,+17.01%,+8.56%,1.13,1.74,"298,342",19.74,N/A
-Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-22,73.11,74.20,72.79,74.13,+17.55%,+8.25%,1.35,1.85,"1,336,262",99.06,N/A
-Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-18,183.91,185.63,179.66,184.47,+65.59%,+6.54%,5.29,2.95,"963,910",177.81,N/A
-Communication Services,Cable & Satellite,CMCSA,Comcast,s&p500,2026-12-08,27.31,27.36,27.12,27.36,+25.56%,+7.13%,0.26,0.96,"7,795,844",213.29,N/A
-Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-23,50.86,51.42,50.86,51.31,+9.92%,+5.86%,0.45,0.88,"8,090,186",415.10,N/A
-Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-23,134.94,136.63,135.25,136.22,+29.01%,+7.79%,1.28,0.95,"2,356,743",321.04,N/A
-Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-11,195.93,198.03,194.26,197.50,+14.90%,+4.99%,1.61,0.82,"668,357",132.00,N/A
-Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-22,224.13,227.61,224.23,226.93,+24.98%,+7.79%,3.07,1.37,"367,375",83.37,N/A
-Consumer Discretionary,Automobile Manufacturers,F,Ford Motor Company,s&p500,2026-11-04,12.67,12.83,12.56,12.76,+3.06%,+9.90%,0.17,1.35,"17,728,363",226.20,N/A
-Consumer Discretionary,Broadline Retail,AMZN,Amazon,s&p500,2026-12-23,273.24,275.58,273.16,274.21,+11.40%,+5.70%,0.97,0.35,"12,760,068","3,498.94",N/A
-Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-12-23,372.15,379.42,372.65,378.61,+29.54%,+4.75%,6.46,1.74,"236,903",89.69,N/A
-Energy,Oil & Gas Storage & Transportation,TRGP,Targa Resources,s&p500,2026-10-30,314.99,318.20,311.27,316.70,+14.15%,+5.95%,5.53,1.78,"381,240",120.74,N/A
-Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-12-08,677.43,685.28,675.68,685.28,+20.59%,+6.12%,11.91,1.77,"964,796",661.16,N/A
-Financials,Transaction & Payment Processing Services,V,Visa Inc.,s&p500,2026-12-23,440.76,447.45,442.02,447.44,+21.67%,+5.62%,6.68,1.52,"1,986,880",889.01,N/A
-Health Care,Health Care Equipment,BSX,Boston Scientific,s&p500,2026-12-23,46.53,47.11,46.55,47.06,+6.69%,+3.79%,0.53,1.14,"4,323,854",203.48,N/A
-Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-22,724.95,732.95,726.39,732.14,+38.39%,+3.57%,7.71,1.06,"89,314",65.39,N/A
-Health Care,Health Care Facilities,HCA,HCA Healthcare,s&p500,2026-11-16,511.78,517.34,505.46,515.78,+19.23%,+6.63%,6.37,1.25,"276,072",142.39,N/A
-Health Care,Life Sciences Tools & Services,DHR,Danaher Corporation,s&p500,2026-12-21,238.50,239.64,236.64,239.59,+5.39%,+2.32%,2.95,1.25,"755,290",180.96,N/A
-Health Care,Life Sciences Tools & Services,TMO,Thermo Fisher Scientific,s&p500,2026-11-09,721.63,728.07,717.70,727.79,+7.25%,+2.21%,8.01,1.11,"415,692",302.54,N/A
-Industrials,Aerospace & Defense,GD,General Dynamics,s&p500,2026-12-09,379.42,381.20,378.02,381.02,+14.02%,+6.05%,1.85,0.49,"352,796",134.42,N/A
-Industrials,Aerospace & Defense,GE,GE Aerospace,s&p500,2026-12-23,356.07,361.61,355.29,360.40,+13.25%,+8.60%,4.33,1.22,"1,624,111",585.33,N/A
-Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-23,247.61,250.37,246.99,249.79,+9.40%,+3.68%,2.18,0.88,"538,118",134.42,N/A
-Industrials,Aerospace & Defense,RTX,RTX Corporation,s&p500,2026-12-23,209.39,211.46,209.21,211.46,+12.68%,+7.56%,2.07,0.99,"1,456,254",307.94,N/A
-Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-12-23,196.99,198.37,196.90,198.37,+21.76%,+3.87%,1.38,0.7,"307,183",60.94,N/A
-Industrials,Diversified Support Services,CPRT,Copart,s&p500,2026-12-23,33.83,34.17,33.85,34.14,+25.42%,+4.82%,0.31,0.92,"6,761,257",230.83,N/A
-Industrials,Heavy Electrical Equipment,GNRC,Generac,s&p500,2026-12-03,234.77,241.90,229.19,239.49,+16.70%,+5.24%,14.37,6.38,"1,135,736",272.00,N/A
-Industrials,Research & Consulting Services,VRSK,Verisk Analytics,s&p500,2026-11-16,212.76,215.66,212.31,215.45,+28.42%,+5.16%,2.97,1.4,"257,846",55.55,N/A
-Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-12-23,231.83,236.19,231.46,234.56,+14.46%,+6.78%,2.73,1.18,"3,361,083",788.38,N/A
-Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-21,131.50,133.97,131.36,133.23,+24.82%,+6.40%,2.14,1.63,"8,185,188","1,090.51",N/A
-Information Technology,Communications Equipment,MSI,Motorola Solutions,s&p500,2026-12-04,566.97,569.37,563.59,568.50,+25.75%,+2.81%,3.92,0.69,"189,484",107.72,N/A
-Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-23,338.05,342.79,338.00,342.37,+21.38%,+5.69%,4.32,1.28,"195,134",66.81,N/A
-Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-23,199.41,204.50,199.89,202.14,+14.64%,+12.63%,2.73,1.37,"2,028,007",409.94,N/A
-Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-08,32.81,32.99,32.45,32.82,+57.41%,+6.39%,0.59,1.83,"2,012,659",66.06,N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-23,496.60,506.91,496.80,500.95,+27.76%,+7.50%,4.35,0.88,"2,288,415","1,146.38",N/A
-Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-18,186.10,189.57,184.02,188.06,+44.30%,+4.30%,3.19,1.73,"405,532",76.26,N/A
-Materials,Construction Materials,MLM,Martin Marietta Materials,s&p500,2026-12-23,563.74,569.06,561.33,566.03,+15.34%,+5.36%,2.29,0.41,"219,263",124.11,N/A
-Real Estate,Data Center REITs,EQIX,Equinix,s&p500,2026-11-12,"1,072.77","1,074.80","1,061.36","1,072.96",+6.12%,+2.23%,11.03,1.04,"177,529",190.48,N/A
-Real Estate,Health Care REITs,DOC,Healthpeak Properties,s&p500,2026-11-27,20.96,21.00,20.64,21.00,+4.45%,+5.94%,0.33,1.57,"2,245,499",47.14,N/A
-Real Estate,Health Care REITs,VTR,Ventas,s&p500,2026-12-23,91.75,93.11,91.47,92.99,+6.84%,+3.74%,1.24,1.35,"641,373",59.64,N/A
-Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-23,262.81,266.83,262.67,266.83,+14.54%,+4.87%,4.02,1.53,"948,313",253.04,N/A
-Real Estate,Multi-Family Residential REITs,MAA,Mid-America Apartment Communities,s&p500,2026-11-04,122.15,123.57,120.84,123.46,+4.33%,+4.75%,2.08,1.71,"419,733",51.82,N/A
-Real Estate,Multi-Family Residential REITs,UDR,"UDR, Inc.",s&p500,2026-12-23,37.97,38.69,38.00,38.69,+14.37%,+4.01%,0.72,1.9,"1,212,983",46.93,N/A
-Real Estate,Multi-Family Residential REITs,VMRK,Vivmark Residential,s&p500,2026-12-23,67.56,68.69,67.35,68.69,+11.94%,+3.67%,1.14,1.68,"1,067,725",73.35,N/A
-Real Estate,Single-Family Residential REITs,INVH,Invitation Homes,s&p500,2026-12-02,27.96,28.28,27.74,28.28,+6.56%,+4.24%,0.53,1.91,"1,739,168",49.18,N/A
-Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-23,201.18,204.20,201.43,204.14,+21.51%,+4.08%,2.96,1.47,"609,321",124.39,N/A
-Utilities,Electric Utilities,EIX,Edison International,s&p500,2026-12-04,64.37,64.86,64.43,64.86,+26.02%,+2.42%,0.50,0.78,"748,811",48.57,N/A
-Utilities,Independent Power Producers & Energy Traders,NRG,NRG Energy,s&p500,2026-12-21,109.08,110.46,108.50,109.44,+12.82%,+3.14%,0.65,0.6,"1,044,286",114.29,N/A
-Utilities,Multi-Utilities,PCG,PG&E Corporation,s&p500,2026-12-23,14.79,15.00,14.82,15.00,+25.52%,+1.76%,0.21,1.42,"8,845,102",132.68,N/A
+Communication Services,Advertising,APP,AppLovin,s&p500,2026-12-22,497.60,509.68,496.90,505.65,+64.04%,+12.35%,9.16,1.84,"2,168,188","1,096.34",N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-22,65.37,66.22,65.23,66.17,+17.01%,+8.56%,1.13,1.74,"766,411",50.71,N/A
+Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-22,73.11,74.21,72.79,74.13,+17.55%,+8.25%,1.35,1.85,"1,337,045",99.12,N/A
+Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-18,183.91,185.66,179.66,184.47,+65.59%,+6.54%,5.29,2.95,"965,625",178.13,N/A
+Communication Services,Cable & Satellite,CMCSA,Comcast,s&p500,2026-12-08,27.31,27.36,27.12,27.36,+25.56%,+7.13%,0.26,0.96,"9,873,806",270.15,N/A
+Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-23,50.86,51.42,50.86,51.29,+9.88%,+5.82%,0.43,0.85,"8,198,872",420.52,N/A
+Communication Services,Movies & Entertainment,DIS,Walt Disney Company (The),s&p500,2026-12-23,134.94,136.63,135.25,136.27,+29.06%,+7.83%,1.33,0.99,"3,525,869",480.47,N/A
+Communication Services,Movies & Entertainment,LYV,Live Nation Entertainment,s&p500,2026-12-11,195.93,198.03,194.26,197.50,+14.90%,+4.99%,1.61,0.82,"669,020",132.13,N/A
+Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-22,224.13,227.61,224.23,227.05,+25.04%,+7.84%,3.18,1.42,"367,495",83.44,N/A
+Consumer Discretionary,Automobile Manufacturers,F,Ford Motor Company,s&p500,2026-11-04,12.67,12.83,12.56,12.75,+2.99%,+9.82%,0.16,1.27,"19,567,490",249.49,N/A
+Consumer Discretionary,Broadline Retail,AMZN,Amazon,s&p500,2026-12-23,273.24,275.58,273.16,274.21,+11.40%,+5.70%,0.97,0.35,"13,949,829","3,825.18",N/A
+Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-12-23,372.15,379.42,372.65,378.61,+29.54%,+4.75%,6.46,1.74,"312,409",118.28,N/A
+Energy,Oil & Gas Storage & Transportation,TRGP,Targa Resources,s&p500,2026-10-30,314.99,318.20,311.27,316.52,+14.09%,+5.89%,5.35,1.72,"531,130",168.11,N/A
+Financials,Transaction & Payment Processing Services,MA,Mastercard,s&p500,2026-12-08,677.43,685.49,675.68,685.49,+20.63%,+6.15%,12.12,1.8,"970,254",665.10,N/A
+Financials,Transaction & Payment Processing Services,V,Visa Inc.,s&p500,2026-12-23,440.76,447.45,442.02,447.41,+21.66%,+5.61%,6.65,1.51,"1,999,941",894.79,N/A
+Health Care,Health Care Equipment,BSX,Boston Scientific,s&p500,2026-12-23,46.53,47.12,46.55,47.05,+6.67%,+3.77%,0.52,1.12,"4,609,660",216.88,N/A
+Health Care,Health Care Equipment,IDXX,Idexx Laboratories,s&p500,2026-12-22,724.95,732.95,726.39,732.14,+38.39%,+3.57%,7.71,1.06,"110,600",80.97,N/A
+Health Care,Health Care Facilities,HCA,HCA Healthcare,s&p500,2026-11-16,511.78,517.34,505.46,515.47,+19.16%,+6.57%,6.06,1.19,"276,291",142.42,N/A
+Health Care,Life Sciences Tools & Services,DHR,Danaher Corporation,s&p500,2026-12-21,238.50,239.64,236.64,239.49,+5.35%,+2.28%,2.85,1.2,"925,203",221.58,N/A
+Health Care,Life Sciences Tools & Services,TMO,Thermo Fisher Scientific,s&p500,2026-11-09,721.63,728.27,717.70,728.27,+7.32%,+2.28%,8.49,1.18,"529,703",385.77,N/A
+Industrials,Aerospace & Defense,GD,General Dynamics,s&p500,2026-12-09,379.42,381.32,378.02,381.32,+14.11%,+6.13%,2.15,0.57,"408,269",155.68,N/A
+Industrials,Aerospace & Defense,GE,GE Aerospace,s&p500,2026-12-23,356.07,361.61,355.29,360.12,+13.16%,+8.52%,4.05,1.14,"1,635,299",588.90,N/A
+Industrials,Aerospace & Defense,HWM,Howmet Aerospace,s&p500,2026-12-23,247.61,250.37,246.99,249.84,+9.43%,+3.70%,2.23,0.9,"609,162",152.19,N/A
+Industrials,Aerospace & Defense,RTX,RTX Corporation,s&p500,2026-12-23,209.39,211.46,209.21,211.38,+12.64%,+7.52%,1.99,0.95,"1,662,988",351.52,N/A
+Industrials,Data Processing & Outsourced Services,BR,Broadridge Financial Solutions,s&p500,2026-12-23,196.99,198.37,196.90,198.30,+21.72%,+3.83%,1.31,0.67,"307,223",60.92,N/A
+Industrials,Diversified Support Services,CPRT,Copart,s&p500,2026-12-23,33.83,34.17,33.85,34.14,+25.42%,+4.82%,0.31,0.92,"7,015,687",239.52,N/A
+Industrials,Heavy Electrical Equipment,GNRC,Generac,s&p500,2026-12-03,234.77,241.90,229.19,239.55,+16.73%,+5.26%,14.43,6.41,"1,192,076",285.56,N/A
+Industrials,Research & Consulting Services,VRSK,Verisk Analytics,s&p500,2026-11-16,212.76,215.66,212.31,215.45,+28.42%,+5.16%,2.97,1.4,"258,257",55.64,N/A
+Information Technology,Communications Equipment,ANET,Arista Networks,s&p500,2026-12-23,231.83,236.19,231.46,234.54,+14.45%,+6.77%,2.71,1.17,"3,493,697",819.41,N/A
+Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-21,131.50,133.97,131.36,133.23,+24.82%,+6.40%,2.14,1.63,"9,261,996","1,233.98",N/A
+Information Technology,Communications Equipment,MSI,Motorola Solutions,s&p500,2026-12-04,566.97,569.37,563.59,568.70,+25.80%,+2.84%,4.12,0.73,"348,607",198.25,N/A
+Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-23,338.05,342.79,338.00,342.37,+21.38%,+5.69%,4.32,1.28,"195,210",66.83,N/A
+Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-23,199.41,204.50,199.89,202.14,+14.64%,+12.63%,2.73,1.37,"2,230,073",450.79,N/A
+Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-08,32.81,32.99,32.45,32.82,+57.41%,+6.39%,0.59,1.83,"2,998,437",98.41,N/A
+Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-23,496.60,506.91,496.80,500.95,+27.76%,+7.50%,4.35,0.88,"2,876,195","1,440.83",N/A
+Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-18,186.10,189.57,184.02,188.06,+44.30%,+4.30%,3.19,1.73,"408,049",76.74,N/A
+Materials,Construction Materials,MLM,Martin Marietta Materials,s&p500,2026-12-23,563.74,569.06,561.33,566.03,+15.34%,+5.36%,2.29,0.41,"240,610",136.19,N/A
+Real Estate,Data Center REITs,EQIX,Equinix,s&p500,2026-11-12,"1,072.77","1,074.80","1,061.36","1,072.96",+6.12%,+2.23%,11.03,1.04,"225,462",241.91,N/A
+Real Estate,Health Care REITs,DOC,Healthpeak Properties,s&p500,2026-11-27,20.96,21.00,20.64,20.99,+4.43%,+5.91%,0.32,1.55,"2,247,558",47.18,N/A
+Real Estate,Health Care REITs,VTR,Ventas,s&p500,2026-12-23,91.75,93.13,91.47,93.13,+7.00%,+3.89%,1.38,1.5,"642,585",59.84,N/A
+Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-23,262.81,266.83,262.67,266.81,+14.53%,+4.86%,4.00,1.52,"987,443",263.46,N/A
+Real Estate,Multi-Family Residential REITs,MAA,Mid-America Apartment Communities,s&p500,2026-11-04,122.15,123.58,120.84,123.54,+4.39%,+4.82%,2.16,1.78,"419,985",51.88,N/A
+Real Estate,Multi-Family Residential REITs,UDR,"UDR, Inc.",s&p500,2026-12-23,37.97,38.71,38.00,38.71,+14.43%,+4.06%,0.74,1.95,"1,697,825",65.72,N/A
+Real Estate,Multi-Family Residential REITs,VMRK,Vivmark Residential,s&p500,2026-12-23,67.56,68.72,67.35,68.72,+11.98%,+3.71%,1.16,1.72,"1,068,906",73.46,N/A
+Real Estate,Single-Family Residential REITs,INVH,Invitation Homes,s&p500,2026-12-02,27.96,28.29,27.74,28.29,+6.59%,+4.28%,0.54,1.95,"1,754,491",49.63,N/A
+Real Estate,Telecom Tower REITs,AMT,American Tower,s&p500,2026-12-23,201.18,204.29,201.43,204.29,+21.60%,+4.16%,3.11,1.55,"613,922",125.42,N/A
+Utilities,Electric Utilities,EIX,Edison International,s&p500,2026-12-04,64.37,64.86,64.43,64.84,+25.98%,+2.38%,0.48,0.75,"749,319",48.59,N/A
+Utilities,Independent Power Producers & Energy Traders,NRG,NRG Energy,s&p500,2026-12-21,109.08,110.46,108.50,109.45,+12.84%,+3.15%,0.66,0.61,"1,046,395",114.53,N/A
+Utilities,Multi-Utilities,PCG,PG&E Corporation,s&p500,2026-12-23,14.79,15.01,14.82,15.01,+25.61%,+1.83%,0.22,1.49,"13,423,347",201.48,N/A
