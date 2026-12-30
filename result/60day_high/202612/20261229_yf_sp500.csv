@@ -2,7 +2,7 @@
 Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-24,66.17,66.34,65.60,66.26,+17.69%,+3.32%,0.40,0.61,"656,250",43.48,N/A
 Communication Services,Broadcasting,FOXA,Fox Corporation (Class A),s&p500,2026-12-22,73.11,74.21,72.79,74.13,+17.55%,+8.25%,1.35,1.85,"1,337,000",99.11,N/A
 Communication Services,Cable & Satellite,CHTR,Charter Communications,s&p500,2026-12-18,183.91,185.66,179.64,184.47,+65.59%,+6.54%,5.29,2.95,"965,600",178.12,N/A
-Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-23,50.86,51.42,50.86,51.29,+9.88%,+5.82%,0.43,0.85,"8,198,900",420.52,N/A
+Communication Services,Integrated Telecommunication Services,VZ,Verizon,s&p500,2026-12-24,51.29,51.68,51.28,51.33,+11.64%,+2.43%,0.04,0.08,"13,140,200",674.49,N/A
 Communication Services,Movies & Entertainment,TKO,TKO Group Holdings,s&p500,2026-12-22,224.13,227.64,224.23,227.05,+25.04%,+7.84%,3.18,1.42,"367,500",83.44,N/A
 Consumer Discretionary,Restaurants,DPZ,Domino's,s&p500,2026-12-28,380.40,384.27,380.50,382.02,+27.51%,+4.44%,1.62,0.43,"462,801",176.80,N/A
 Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-12-28,245.98,247.40,243.93,247.38,+28.01%,+2.31%,1.40,0.57,"710,579",175.78,N/A
@@ -25,5 +25,5 @@ Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2
 Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-28,202.79,209.69,203.50,208.01,+16.36%,+6.60%,5.22,2.57,"4,247,364",883.49,N/A
 Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-24,32.82,33.40,32.58,33.33,+51.36%,+3.32%,0.77,2.36,"6,104,300",203.46,N/A
 Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-24,500.95,513.68,499.46,507.71,+27.79%,+2.93%,7.60,1.52,"5,227,348","2,653.98",N/A
+Materials,Steel,NUE,Nucor,s&p500,2026-11-02,277.65,279.41,274.15,278.66,+17.96%,+4.50%,2.90,1.05,"632,000",176.11,N/A
 Real Estate,Health Care REITs,VTR,Ventas,s&p500,2026-12-23,91.75,93.13,91.47,93.13,+7.00%,+3.89%,1.38,1.5,"642,600",59.85,N/A
-Real Estate,Health Care REITs,WELL,Welltower,s&p500,2026-12-23,262.81,266.83,262.67,266.81,+14.53%,+4.86%,4.00,1.52,"987,400",263.45,N/A
