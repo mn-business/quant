@@ -1,13 +1,21 @@
 ﻿섹터A,섹터B,종목코드,종목명,시장구분,기존최고가달성일,기존최고가,당일최고가,당일최저가,당일종가,3개월 종가 상승률,1주 종가 상승률,대비,등락률,종료일 거래량,종료일 거래금액(백만원),종료일 시가총액(억원)
-Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-12-29,247.38,248.25,246.67,247.46,+25.35%,+1.63%,0.08,0.03,"256,445",63.46,N/A
+Communication Services,Broadcasting,FOX,Fox Corporation (Class B),s&p500,2026-12-29,66.26,66.60,65.90,66.27,+20.67%,+1.38%,0.01,0.02,"827,600",54.85,N/A
+Consumer Discretionary,Restaurants,DRI,Darden Restaurants,s&p500,2026-12-29,247.38,248.96,246.67,248.30,+25.78%,+1.98%,0.92,0.37,"911,300",226.28,N/A
 Financials,Diversified Banks,TFC,Truist Financial,s&p500,2026-12-29,"37,900.00","40,350.00","37,800.00","40,350.00",+87049.03%,+96269.72%,"2,450.00",6.46,"1,200",48.42,N/A
-Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-29,273.31,274.18,272.90,273.53,+18.37%,+1.51%,0.22,0.08,"116,491",31.86,N/A
-Information Technology,Application Software,OKTA,"Okta, Inc.",s&p500,2026-12-29,242.50,264.00,247.99,260.98,+22.74%,+15.50%,18.48,7.62,"3,658,478",954.77,N/A
-Information Technology,Application Software,PLTR,Palantir Technologies,s&p500,2026-10-12,209.00,216.18,209.43,210.69,+10.87%,+2.40%,2.16,1.04,"11,744,259","2,474.40",N/A
-Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-29,134.95,140.00,136.22,138.05,+27.42%,+5.69%,3.10,2.3,"10,358,994","1,430.06",N/A
-Information Technology,Internet Services & Infrastructure,AKAM,Akamai Technologies,s&p500,2026-12-29,122.00,130.22,125.68,127.57,+19.30%,+7.58%,5.57,4.56,"3,448,757",439.94,N/A
-Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-29,349.15,354.84,349.75,353.51,+23.22%,+4.61%,4.36,1.25,"150,407",53.17,N/A
-Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-29,208.01,219.00,211.30,217.10,+21.47%,+10.35%,9.09,4.37,"3,128,385",679.16,N/A
-Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-29,33.33,35.20,33.76,34.67,+55.80%,+6.69%,1.33,4.01,"4,320,873",149.78,N/A
-Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-24,500.95,513.68,499.33,507.71,+27.79%,+2.93%,7.60,1.52,"5,284,700","2,683.09",N/A
-Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-28,188.68,190.92,187.45,189.18,+39.28%,+3.28%,0.68,0.36,"241,478",45.68,N/A
+Financials,Financial Exchanges & Data,CME,CME Group,s&p500,2026-12-29,323.66,325.32,322.12,324.22,+22.30%,+2.20%,0.56,0.17,"867,300",281.20,N/A
+Financials,Financial Exchanges & Data,MCO,Moody's Corporation,s&p500,2026-12-29,"4,200.00","4,200.00","4,000.00","4,200.00",+838.84%,+771.75%,0.00,0.0,900,3.78,N/A
+Health Care,Health Care Services,DGX,Quest Diagnostics,s&p500,2026-12-29,273.31,274.19,272.72,273.63,+18.41%,+1.54%,0.32,0.12,"510,100",139.58,N/A
+Industrials,Aerospace & Defense,GD,General Dynamics,s&p500,2026-12-24,381.32,384.12,379.26,382.86,+15.07%,+1.20%,2.39,0.63,"1,176,000",450.24,N/A
+Industrials,Aerospace & Defense,NOC,Northrop Grumman,s&p500,2026-12-04,586.80,588.31,579.89,587.76,+21.94%,+1.79%,5.01,0.86,"551,700",324.27,N/A
+Information Technology,Application Software,OKTA,"Okta, Inc.",s&p500,2026-12-29,242.50,264.00,247.99,254.05,+19.48%,+12.44%,11.55,4.76,"5,815,100","1,477.33",N/A
+Information Technology,Application Software,PLTR,Palantir Technologies,s&p500,2026-10-12,209.00,216.19,208.20,212.92,+12.04%,+3.48%,4.39,2.11,"21,601,500","4,599.39",N/A
+Information Technology,Communications Equipment,CSCO,Cisco,s&p500,2026-12-29,134.95,140.02,136.22,137.38,+26.80%,+5.18%,2.43,1.8,"22,587,400","3,103.06",N/A
+Information Technology,Internet Services & Infrastructure,AKAM,Akamai Technologies,s&p500,2026-12-29,122.00,130.22,124.65,125.32,+17.20%,+5.68%,3.32,2.72,"5,712,500",715.89,N/A
+Information Technology,Internet Services & Infrastructure,VRSN,Verisign,s&p500,2026-12-29,349.15,354.84,349.75,351.45,+22.50%,+4.00%,2.30,0.66,"516,800",181.63,N/A
+Information Technology,Systems Software,FTNT,Fortinet,s&p500,2026-12-29,208.01,219.00,211.00,214.82,+20.20%,+9.20%,6.81,3.27,"5,417,000","1,163.68",N/A
+Information Technology,Systems Software,GEN,Gen Digital,s&p500,2026-12-29,33.33,35.20,33.76,34.86,+56.67%,+7.29%,1.53,4.59,"10,217,000",356.16,N/A
+Information Technology,Systems Software,PANW,Palo Alto Networks,s&p500,2026-12-29,507.71,535.85,516.09,522.92,+31.97%,+6.09%,15.21,3.0,"8,096,100","4,233.61",N/A
+Information Technology,Technology Distributors,CDW,CDW Corporation,s&p500,2026-12-28,188.68,190.92,187.45,189.61,+39.59%,+3.51%,1.11,0.59,"865,500",164.11,N/A
+Materials,Construction Materials,VMC,Vulcan Materials Company,s&p500,2026-12-28,"3,500.00","3,730.00","3,500.00","3,680.00",+1408.32%,+1221.65%,180.00,5.14,"7,700",28.34,N/A
+Real Estate,Telecom Tower REITs,CCI,Crown Castle,s&p500,2026-12-28,"25,000.00","25,400.00","23,250.00","25,000.00",+54.80%,+10.62%,0.00,0.0,"3,500",87.50,N/A
+Utilities,Multi-Utilities,CMS,CMS Energy,s&p500,2026-12-29,"4,580.00","4,580.00","4,580.00","4,580.00",+7096.73%,+6474.79%,0.00,0.0,"4,500",20.61,N/A
